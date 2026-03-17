@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> S.G.R.R public School Minecraft SMP.com</title> 
+  
+
+  <style>
+
+   body {
+      margin: 0;
+      font-family:'Press Startv2P' ,cursive;
+      background-color: #0f1f0f;
+      color: #d4ffd4;
+    }
+
+    header {
+      background-color: #1f3d1f;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      border-bottom: 3px solid #f04a13;
+    }
+
+    nav {
+      background-color: #21481a;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #00ff88;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 30px;
+      border-bottom: 1px solid #1f3d1f;
+    }
+
+    .ip-box {
+      background-color: #1f3d1f;
+      padding: 15px;
+      margin-top: 10px;
+      border-radius: 10px;
+      border: 2px solid #00ff88;
+      font-family: monospace;
+      font-size: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    button {
+      background-color: #00ff88;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: #00cc6a;
+    }
+
+    footer {
+      background-color: #1f3d1f;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      border-top: 2px solid #00ff88;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  S.G.R.R Public School Minecraft SMP 
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#join">Join</a>
+  <a href="#rules">Rules</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>Sky Has No Limits</h2>
+  <p>Welcome to our school Minecraft Survival Multiplayer (SMP) server! Build, explore, and survive with your classmates in a fun and friendly environment.(Flintgaming14) is {Bhavesh Choudhary}</p>
+</section>
+
+<section id="join">
+  <h3>Join the Server</h3>
+  <h2>Use the IP below to join the SMP Java Bedrock Both:</h2>
+<p>Open Minecraft</p>
+  <div class="ip-box">
+    <span id="java-ip">mc.clubcraft.net</span>
+    <button onclick="copyIP('java-ip')">Copy</button>
+  </div>
+</section>
+
+<section id="rules">
+  <h2>Server Rules</h2>
+  <ul>
+    <li>No griefing or stealing on Spawn</li>
+    <li>Respect all players</li>
+    <li>No hacking or cheating</li>
+    <li>Keep chat friendly</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact / Discord</h2>
+  <p>Join our Discord for updates and events!</p>
+  <div class="ip-box">
+    <span id="discord-link">discord.gg/yourserver</span>
+    <button onclick="copyIP('discord-link')">Copy</button>
+  </div>
+</section>
+
+<footer>
+  © 2026 School SMP | Made for Students 
+</footer>
+
+<script>
+function copyIP(id) {
+  const text = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(text);
+  alert("Copied: " + text);
+}
+</script>
+
+</body>
+</html>
